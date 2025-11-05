@@ -1,4 +1,10 @@
 package br.edu.fiec.encrypt_project.respositories;
 
-public class UsuarioRepository {
+import br.edu.fiec.encrypt_project.models.Usuario;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface UsuarioRepository extends JpaRepository<Usuario, Integer> {
+
 }
