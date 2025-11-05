@@ -38,7 +38,7 @@ public class Usuario {
     @Column(name="email")
     private String email;
 
-    @Column(name="senha")
+    @Column(name="senha", length = 512)
     private String senha;
 
 
